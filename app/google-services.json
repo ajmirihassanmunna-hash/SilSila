@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255387639382",
+    "project_id": "silsila-12ddd",
+    "storage_bucket": "silsila-12ddd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255387639382:android:a09317d60868682926a5f7",
+        "android_client_info": {
+          "package_name": "com.silsila.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_fkTGtSbl0BBuaQXbE7qu1aN87SkLMbo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

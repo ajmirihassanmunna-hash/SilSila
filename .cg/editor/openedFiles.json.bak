@@ -1,0 +1,21 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/CodeOnTheGoProjects/SilSila/app/src/main/java/com/silsila/app/MainActivity.kt",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 1275,
+          "line": 40
+        },
+        "start": {
+          "column": 0,
+          "index": 1,
+          "line": 1
+        }
+      }
+    }
+  ],
+  "projectPath": "/storage/emulated/0/CodeOnTheGoProjects/SilSila",
+  "selectedFile": "/storage/emulated/0/CodeOnTheGoProjects/SilSila/app/src/main/java/com/silsila/app/MainActivity.kt"
+}

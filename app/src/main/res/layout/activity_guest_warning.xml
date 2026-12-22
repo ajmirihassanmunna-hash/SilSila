@@ -1,0 +1,83 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="22dp"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠"
+            android:textSize="48sp"
+            android:textColor="#D69A27"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Guest Mode - Limited Access"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#173D34"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="You are continuing as a Guest. Guest users can only use chatting features. Audio Calling, Video Calling, Group Calling and other features are unavailable."
+            android:textSize="14sp"
+            android:textColor="#64756F"
+            android:lineSpacingExtra="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="To unlock all SilSila features, sign in with your TrustByte Digital ID."
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#16866C"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/continue_guest_button"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="28dp"
+            android:text="Continue as Guest"
+            android:textAllCaps="false"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#16866C"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/back_login_button"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="10dp"
+            android:text="Back to Login"
+            android:textAllCaps="false"
+            android:textColor="#16866C"
+            app:cornerRadius="12dp"
+            app:strokeColor="#16866C"
+            app:strokeWidth="1dp"
+            app:backgroundTint="#FFFFFF"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
